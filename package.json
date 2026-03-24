@@ -1,0 +1,23 @@
+{
+  "name": "analise-investimentos",
+  "version": "1.0.0",
+  "description": "MVP de automacao e analise de dados de investimentos para Brasil e Estados Unidos.",
+  "private": false,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "investimentos",
+    "mercado-financeiro",
+    "render",
+    "dashboard",
+    "automacao"
+  ],
+  "author": "Humberto Habib",
+  "license": "MIT"
+}
